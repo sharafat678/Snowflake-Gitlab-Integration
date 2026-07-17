@@ -1,5 +1,3 @@
-# Snowflake-Gitlab-Integration
-How to integrate snowflake with gitlab and create the pipeline.
 # Snowflake – GitLab Integration Guide
 
 ## Purpose
@@ -179,7 +177,7 @@ variables:
 
 deploy:
   stage: deploy
-  image: registry.gitlab.scania.com.cn/pnl/mona:snowdbt  # Pre-built image with Snowflake CLI
+  image: registry.gitlab.yourdomain.com.cn/pnl/mona:snowdbt  # Pre-built image with Snowflake CLI, you need to built your own image that contains snow-cli. As this image is located in my private repo.
   
   before_script:
     - |
